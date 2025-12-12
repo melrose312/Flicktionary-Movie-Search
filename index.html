@@ -24,8 +24,21 @@
     </nav>
 
     <div class="search__container">
-      <input id="searchInput" type="text" placeholder="Search by Title..." />
-      <button>Search</button>
+      <input id="searchInput" 
+      type="text" 
+      placeholder="Search by Title..."
+      onkeydown="handleKeyPress(event)" />
+      <button onclick="handleSearchClick()">Search</button>
+    </div>
+    <div class="results__header">
+      <h2>Search Results For: <span class="searchTermLabel"></span></h2>
+      <div class="results__sort">
+        <select id="sortMovies" onchange="sortChange(event)">
+          <option value="" disabled selected>Sort by year</option>
+          <option value="newest">Newest to Oldest</option>
+          <option value="oldest">Oldest to Newest</option>
+        </select>
+      </div>
     </div>
     <div class="container">
       <div class="movies"></div>
