@@ -19,6 +19,8 @@ p {
   color: goldenrod;
 }
 
+
+
 /* NAVIGATION BAR */
 .navbar {
   background-color: darkred;
@@ -49,6 +51,8 @@ p {
 .navbar a:hover {
   color: goldenrod;
 }
+
+
 
 /* SEARCH BAR */
 .search__container {
@@ -97,14 +101,17 @@ p {
   width: 100%;
 }
 
-/* HEADER */
 
+
+/* HEADER */
 .header__img--wrapper {
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 48px;
 }
+
+
 
 /* MOVIES */
 .movies {

@@ -4,41 +4,31 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Flicktionary Movie Search</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
   </head>
   <body>
-    <!DOCTYPE html>
-    <html lang="en">
-      <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Flicktionary Movie Search</title>
-        <link rel="stylesheet" href="styles.css" />
-        <script src="app.js" defer></script>
-      </head>
-      <body>
-        <nav class="navbar">
-            <div class="nav__logo-icon--wrapper">
-          <div class="nav__logo--icon">
-            <img src="./assets/Flick Logo.resize.png" class="nav__logo--img" alt="" />
-          </div>
-          </div>
-          <a href="#">Home</a>
-          <a href="#">Search</a>
-          <a href="#">About</a>
-        </nav>
-
-        <div class="search__container">
-          <input
-            id="searchInput"
-            type="text"
-            placeholder="Search by Title..."
+    <nav class="navbar">
+      <div class="nav__logo-icon--wrapper">
+        <div class="nav__logo--icon">
+          <img
+            src="./assets/Flick Logo.resize.png"
+            class="nav__logo--img"
+            alt=""
           />
-          <button>Search</button>
         </div>
-        <div class="container">
-          <div class="movies"></div>
-        </div>
-      </body>
-    </html>
+      </div>
+      <a href="#">Home</a>
+      <a href="#">Search</a>
+      <a href="#">About</a>
+    </nav>
+
+    <div class="search__container">
+      <input id="searchInput" type="text" placeholder="Search by Title..." />
+      <button>Search</button>
+    </div>
+    <div class="container">
+      <div class="movies"></div>
+    </div>
   </body>
 </html>
